@@ -1,0 +1,16 @@
+# Virtual environment & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Large raw/processed data & trained model binaries (optional: remove if you want small files tracked)
+data/
+outputs/
+artifacts/
+*.csv
+*.xlsx
+*.zip
+*.joblib
+*.db
